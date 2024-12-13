@@ -1,4 +1,5 @@
 # BOM
+
 ## Here is a list of what you need to finish mounting your Active Pedals:
 
 ### Screws and others accessories:
@@ -13,3 +14,18 @@ N.4 Ball Bearing D22xd8xH7
  
 N.4 M4x20mm screws to fix two SK8 to the Linear Guide (it depends on your setup and on your Linear guide)
 
+### Linear guide
+
+Linear guide from Aliexpress (1605 or 1610 Ballscrew 100mm stroke) https://it.aliexpress.com/item/32949212504.html?spm=a2g0o.order_list.order_list_main.29.133e3696bEdljh&gatewayAdapt=glo2ita
+
+or
+
+Linear guide from JKK (mod. JKK60-5-P-150-A1-F4) https://jlcmc.com/product/s/B16/BQD-JKK60/steel-linear-actuators--kk60-series?k=JKK60-5-P-150-A1-F4&productModelNumber=JKK60-5-P-150-A1-F4
+
+### Motor
+
+130W Motor from Stepperonline https://www.omc-stepperonline.com/fr/nema-23-servomoteur-simple-integre-130w-3000rpm-0-45nm-63-73oz-in-20-50vdc-servomoteur-arbre-court-isv57t-130s
+
+or
+
+180W Motor from Stepperonline https://www.omc-stepperonline.com/fr/servomoteur-integre-easy-nema-23-180w-3000rpm-0-6nm-84-98oz-in-20-50vdc-servomoteur-arbre-court-isv57t-180s
