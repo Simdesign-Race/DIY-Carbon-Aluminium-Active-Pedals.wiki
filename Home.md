@@ -14,7 +14,7 @@ The Carbon and Aluminium Set comes already assembled and Ready to use with a Tot
 
 ![The Alu Set](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/The%20Aluminium%20Set.png "The Alu Set")
 
-This Aluminium set is designet to fit different kind of Linear Guide with a maximum stroke of 100mm and a total lenght of 220mm or less. You'll can use two kind of Stepper Motor from Stepperonline. The 130W (highly suggested) or the 180W.
+This Aluminium set is designed to fit different kind of Linear Guide with a maximum stroke of 100mm and a total lenght of 220mm or less. You'll can use two kind of Stepper Motor from Stepperonline. The 130W (highly suggested) or the 180W.
 
 You will find here link to some example:
 
