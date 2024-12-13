@@ -24,6 +24,8 @@ You will find here link to some example:
 
 [180W Motor from Stepperonline](https://www.omc-stepperonline.com/fr/servomoteur-integre-easy-nema-23-180w-3000rpm-0-6nm-84-98oz-in-20-50vdc-servomoteur-arbre-court-isv57t-180s)
 
+### Here you find a [BOM](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/wiki/BOM) with a list of all you need to assembly all the rest of components
+
 For All details on electrical connections, PCB or PCBA you need, Power Supply Unit and more, please visit the original DIY Project here: https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal
 
 The Results will be something like this, but 100% aluminium, with no plastic 3D printed parts, and in two color (Blue and Black like the render)
