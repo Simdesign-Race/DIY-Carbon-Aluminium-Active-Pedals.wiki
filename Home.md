@@ -28,4 +28,4 @@ You will find here link to some example:
 
 For All details on electrical connections, PCB or PCBA you need, Power Supply Unit and more, please visit the original DIY Project here: https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal
 
-### Reference Images
+### [Reference Assembling Images](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/wiki/Reference-Assembling-Images)
