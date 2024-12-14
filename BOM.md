@@ -32,6 +32,8 @@ N.4 M5x20mm screws to fit the JKK60 linear guide (insert screws from top side)
 
 N.4 M5 lock nut for the M5x20mm screws
 
+N.1 [Conector Male/Female for 36V power to motor](https://it.aliexpress.com/item/1005003172805226.html?spm=a2g0o.order_list.order_list_main.10.59ad3696h5Jig6&gatewayAdapt=glo2ita)
+
 ### Linear guide
 
 [Linear guide from Aliexpress 1605 or 1610 Ballscrew 100mm stroke](https://it.aliexpress.com/item/32949212504.html?spm=a2g0o.order_list.order_list_main.29.133e3696bEdljh&gatewayAdapt=glo2ita)
