@@ -32,10 +32,16 @@ For All details on electrical connections, PCB or PCBA you need, Power Supply Un
 
 some Images to give you an idea on how to assemble all components:
 
+here you can see the final aspect of your Active Pedal with the ESP32-S3 Electronic Box
+
+01
 ![Example01](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/example01.png "Example 01")
 
+02
 ![Example02](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/example02.png "Example 02")
 
+03
 ![Example03](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/example03.png "Example 03")
 
+here you can see how to assemble the electronic box for ESP32-S3 with its Boot Button
 ![Box Assembling](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/box%20and%20button%20mounting.png "Box Assembling")
