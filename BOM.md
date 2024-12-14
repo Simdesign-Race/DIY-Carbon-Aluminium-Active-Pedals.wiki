@@ -22,7 +22,9 @@ N.4 M3x8mm srews to close the Electronic box for ESP32-S3
 
 N.2 M5x10mm screws to fit the electronic box (choose your version) to the aluminium base
 
-N.8 M4x12 countersunk head screws to fit the linear guide from aliexpress (insert screws from bottom side)
+N.2 M4x8mm countersunk head screws to fit the power board to the plastic box
+
+N.12 M4x12mm countersunk head screws to fit the linear guide from aliexpress (insert screws from bottom side) and to fit the control board to the plastic box
 
 Or
 
