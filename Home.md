@@ -30,4 +30,12 @@ For All details on electrical connections, PCB or PCBA you need, Power Supply Un
 
 ### Reference Images
 
-some Images to give you an idea on how to assemble all components
+some Images to give you an idea on how to assemble all components:
+
+![Example01](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/example01.png "Example 01")
+
+![Example02](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/example02.png "Example 02")
+
+![Example03](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/example03.png "Example 03")
+
+![Box Assembling](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/box%20and%20button%20mounting.png "Box Assembling")
