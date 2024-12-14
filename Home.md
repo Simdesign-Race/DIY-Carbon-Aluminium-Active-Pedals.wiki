@@ -43,5 +43,8 @@ here you can see the final aspect of your Active Pedal with the ESP32-S3 Electro
 03
 ![Example03](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/example03.png "Example 03")
 
-here you can see how to assemble the electronic box for ESP32-S3 with its Boot Button
-![Box Assembling](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/box%20and%20button%20mounting.png "Box Assembling")
+here you can see how to mount the Boot Button in the electronic box for ESP32-S3
+![BootBtn Assembling](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/box%20and%20button%20mounting.png "Boot BTN Assembling")
+
+Here you can see how to assemble and close the Electronic Box for ESP32-S3
+![Box Assembling](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/Box%20Assembling.png "Box Assembling")
