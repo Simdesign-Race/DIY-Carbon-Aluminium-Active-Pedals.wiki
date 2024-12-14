@@ -18,7 +18,9 @@ N.4 M4x20mm screws to mount the two SK8 to the Linear Guide (it depends on your 
 
 N.2 M8x16mm screws to mount the load cell to the two aluminium arms
 
-N.2 M5x10mm screws to assemble the electronic box (choose your version) to the aluminium base
+N.4 M3x8mm srews to close the Electronic box for ESP32-S3
+
+N.2 M5x10mm screws to fit the electronic box (choose your version) to the aluminium base
 
 N.8 M4x12 countersunk head screws to fit the linear guide from aliexpress (insert screws from bottom side)
 
