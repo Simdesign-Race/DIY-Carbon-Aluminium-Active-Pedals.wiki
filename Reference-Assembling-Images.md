@@ -29,4 +29,4 @@
 ![SK8 to Guide](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/guide%20SK8%20mount.png)
 
 ### How to fit the top cover
-[Finish 01](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/finish01.png)
+![Finish 01](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/finish01.png)
