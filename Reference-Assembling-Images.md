@@ -19,8 +19,7 @@
 ### Here you can see how to assemble and close the Electronic Box for ESP32-S3
 ![Box Assembling](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/Box%20Assembling.png "Box Assembling")
 
-### Here you can see how to fit the SK8 Support to the pedal plate
-Front view
+### Here you can see how to fit the SK8 Support to the pedal plate - Front view 
 ![SK8 topedal01](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/Pedal%20SK8%20mount.png)
 
 ### and Rear view
