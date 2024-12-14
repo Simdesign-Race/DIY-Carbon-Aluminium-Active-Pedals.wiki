@@ -8,7 +8,7 @@ The carbon pedal comes already assembled with its ball bearings fitted in place 
 
 N.4 SK8 Support
 
-N.4 M5x30mm screws to mount two SK8 support to the pedal
+N.4 M5x30mm countersunk head screws to mount two SK8 support to the pedal
 
 N.4 M5 Lock Nut to mount two SK8 support to the pedal
 
@@ -19,6 +19,14 @@ N.4 M4x20mm screws to mount the two SK8 to the Linear Guide (it depends on your 
 N.2 M8x16mm screws to mount the load cell to the two aluminium arms
 
 N.2 M5x10mm screws to assemble the electronic box (choose your version) to the aluminium base
+
+N.8 M4x12 countersunk head screws to fit the linear guide from aliexpress (insert screws from bottom side)
+
+Or
+
+N.4 M5x20mm screws to fit the JKK60 linear guide (insert screws from top side) 
+
+N.4 M5 lock nut for the M5x20mm screws
 
 ### Linear guide
 
@@ -38,12 +46,12 @@ or
 
 ### 3d Printed parts
 
-Elettronic box for Gilphilbert control and power board 
+Elettronic box for Gilphilbert control and power board (step arrive soon)
 
-Electronic box for V3 and V4 pcb based on Esp32 and Esp32-S3
+Electronic box for V3 and V4 pcb based on Esp32 and Esp32-S3 (step arrive soon)
 
-Linear Guide cover (optional)
+Linear Guide cover (optional) (step arrive soon)
 
-Dust cover (optional)
+Dust cover (optional) (step arrive soon)
 
-spacer/stroke stopper (optional)
+spacer/stroke stopper (optional) (step arrive soon)
