@@ -46,12 +46,12 @@ or
 
 ### 3d Printed parts
 
-Elettronic box for Gilphilbert control and power board (step arrive soon)
+Elettronic box for Gilphilbert control and power board - (under test)
 
-Electronic box for V3 and V4 pcb based on Esp32 and Esp32-S3 (step arrive soon)
+[Electronic box for V3 and V4 pcb based on Esp32 and Esp32-S3](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Box%20V3-V4%20ESP32-S3%20%2B%20Boot%20Button.step)
 
-Linear Guide cover (optional) (step arrive soon)
+[Linear Guide Cover (optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/top%20cover.step)
 
-Dust cover (optional) (step arrive soon)
+[Dust Cover (optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Dust%20Cover.step)
 
-spacer/stroke stopper (optional) (step arrive soon)
+[Spacer/Stroke Stopper (optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Spacer-Stroke%20Stopper.step)
