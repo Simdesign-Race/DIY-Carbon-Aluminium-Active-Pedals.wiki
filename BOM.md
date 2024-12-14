@@ -50,7 +50,7 @@ or
 
 ### 3d Printed parts
 
-Elettronic box for Gilphilbert control and power board - (under test)
+[Elettronic box for Gilphilbert control and power board](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Box%20GilPhilbert.step)
 
 [Electronic box for V3 and V4 pcb based on Esp32 and Esp32-S3](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Box%20V3-V4%20ESP32-S3%20%2B%20Boot%20Button.step)
 
