@@ -6,26 +6,40 @@
 
 N.4 SK8 Support
 
-N.4 M5x30mm screws to fix two SK8 support to the pedal
+N.4 M5x30mm screws to mount two SK8 support to the pedal
 
-N.4 M5 Lock Nut to fix two SK8 support to the pedal
+N.4 M5 Lock Nut to mount two SK8 support to the pedal
 
 N.4 Ball Bearing D22xd8xH7
  
-N.4 M4x20mm screws to fix two SK8 to the Linear Guide (it depends on your setup and on your Linear guide)
+N.4 M4x20mm screws to mount the two SK8 to the Linear Guide (it depends on your setup and on your Linear guide)
+
+N.2 M8x16mm screws to mount the load cell to the two aluminium arms
 
 ### Linear guide
 
-Linear guide from Aliexpress (1605 or 1610 Ballscrew 100mm stroke) https://it.aliexpress.com/item/32949212504.html?spm=a2g0o.order_list.order_list_main.29.133e3696bEdljh&gatewayAdapt=glo2ita
+[Linear guide from Aliexpress 1605 or 1610 Ballscrew 100mm stroke](https://it.aliexpress.com/item/32949212504.html?spm=a2g0o.order_list.order_list_main.29.133e3696bEdljh&gatewayAdapt=glo2ita)
 
 or
 
-Linear guide from JKK (mod. JKK60-5-P-150-A1-F4) https://jlcmc.com/product/s/B16/BQD-JKK60/steel-linear-actuators--kk60-series?k=JKK60-5-P-150-A1-F4&productModelNumber=JKK60-5-P-150-A1-F4
+[Linear guide from JKK mod. JKK60-5-P-150-A1-F4](https://jlcmc.com/product/s/B16/BQD-JKK60/steel-linear-actuators--kk60-series?k=JKK60-5-P-150-A1-F4&productModelNumber=JKK60-5-P-150-A1-F4)
 
 ### Motor
 
-130W Motor from Stepperonline https://www.omc-stepperonline.com/fr/nema-23-servomoteur-simple-integre-130w-3000rpm-0-45nm-63-73oz-in-20-50vdc-servomoteur-arbre-court-isv57t-130s
+[130W Motor from Stepperonline](https://www.omc-stepperonline.com/fr/nema-23-servomoteur-simple-integre-130w-3000rpm-0-45nm-63-73oz-in-20-50vdc-servomoteur-arbre-court-isv57t-130s)
 
 or
 
-180W Motor from Stepperonline https://www.omc-stepperonline.com/fr/servomoteur-integre-easy-nema-23-180w-3000rpm-0-6nm-84-98oz-in-20-50vdc-servomoteur-arbre-court-isv57t-180s
+[180W Motor from Stepperonline](https://www.omc-stepperonline.com/fr/servomoteur-integre-easy-nema-23-180w-3000rpm-0-6nm-84-98oz-in-20-50vdc-servomoteur-arbre-court-isv57t-180s)
+
+### 3d Printed parts
+
+Elettronic box for Gilphilbert control and power board 
+
+Electronic box for V3 and V4 pcb based on Esp32 and Esp32-S3
+
+Linear Guide cover (optional)
+
+Dust cover (optional)
+
+spacer/stroke stopper (optional)
