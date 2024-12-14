@@ -1,5 +1,7 @@
 # BOM
 
+The carbon pedal comes already assembled with its ball bearings fitted in place and already mounted on the aluminium base - ready to use!
+
 ## Here is a list of what you need to finish mounting your Active Pedals:
 
 ### Screws and others accessories:
@@ -15,6 +17,8 @@ N.4 Ball Bearing D22xd8xH7
 N.4 M4x20mm screws to mount the two SK8 to the Linear Guide (it depends on your setup and on your Linear guide)
 
 N.2 M8x16mm screws to mount the load cell to the two aluminium arms
+
+N.2 M5x10mm screws to assemble the electronic box (choose your version) to the aluminium base
 
 ### Linear guide
 
