@@ -1,0 +1,6 @@
+# Please write here your name and contact info (email or discord) 
+if you want partecipate to the purchasing group and have this Carbon Alu Set at a very low and net price.
+Each time we will reach a minimum of 10 interested people we'll advise you and, only in that moment, you will pay for that.
+
+New order opening on December 20 2024
+
