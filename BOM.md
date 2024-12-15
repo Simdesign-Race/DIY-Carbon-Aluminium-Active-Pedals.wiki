@@ -34,7 +34,7 @@ N.4 M5 lock nut for the M5x20mm screws
 
 N.1 [Conector Male/Female 2Pin for 36V power to motor](https://it.aliexpress.com/item/1005003172805226.html?spm=a2g0o.order_list.order_list_main.10.59ad3696h5Jig6&gatewayAdapt=glo2ita)
 
-N.4 [Ball Bearings](https://amzn.eu/d/7K1ojJU)
+N.4 [Ball Bearings](https://amzn.eu/d/7K1ojJU) D22xd8xH7
 
 ### Linear guide
 
