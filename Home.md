@@ -37,6 +37,7 @@ For All details on electrical connections, PCB order or PCBA you need, Power Sup
 Here you are the minimun and maximun limit within which you can adjust the starting point (zero point) of the pedal plus its maximum travel.
 
 These limits can be greatly increased (almost doubled) simply by removing or modifying the 3D Printed component, called Spacer/Stopper
+(These images and these limits are based on setup with 130W motor (the smaller) and an Aliexpress Linear guide 100mm stroke)
 
 ### Zero Point
 
