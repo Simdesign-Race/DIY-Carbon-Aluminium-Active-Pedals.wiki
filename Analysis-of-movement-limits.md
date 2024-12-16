@@ -16,3 +16,7 @@ The actual limit are good even for using the pedal like a throttle.
 ### Maximum Point
 
 ![Max](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/zero.png)
+
+### Neutral Point
+
+![Neutral](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/neutral.png)
