@@ -26,7 +26,8 @@ N.6 M4x8mm countersunk head screws to fit the power board and the control board 
 
 N.8 M4x12mm countersunk head screws to fit the linear guide from aliexpress to the base (insert screws from bottom side)
 
-Or ________________________________________
+___________________________________________
+or
 
 N.4 M5x20mm screws to fit the JKK60 linear guide (insert screws from top side) 
 
