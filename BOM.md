@@ -6,7 +6,7 @@ The carbon pedal comes already assembled with its ball bearings fitted in place 
 
 ### Screws and others accessories:
 
-N.4 SK8 Support
+N.4 SK8 Support (we are producing our Sk8 with right dimensions. see the wiki home for update)
 
 N.4 M5x30mm countersunk head screws to mount two SK8 support to the pedal
 
