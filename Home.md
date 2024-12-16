@@ -35,7 +35,8 @@ For All details on electrical connections, PCB order or PCBA you need, Power Sup
 ## Analysis of movement limits
 
 Here you are the minimun and maximun limit within which you can adjust the starting point (zero point) of the pedal plus its maximum travel.
-These limits can be increased simply by removing or modifying the 3D Printed component, called Spacer/Stopper
+
+These limits can be greatly increased (almost doubled) simply by removing or modifying the 3D Printed component, called Spacer/Stopper
 
 ### Zero Point
 
