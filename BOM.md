@@ -26,11 +26,12 @@ N.6 M4x8mm countersunk head screws to fit the power board and the control board 
 
 N.8 M4x12mm countersunk head screws to fit the linear guide from aliexpress to the base (insert screws from bottom side)
 
-Or ____________________
+Or ________________________________________
+
 N.4 M5x20mm screws to fit the JKK60 linear guide (insert screws from top side) 
 
 N.4 M5 lock nut for the M5x20mm above screws to fit the JKK60
-________________________
+___________________________________________
 
 N.1 [Conector Male/Female 2Pin for 36V power to motor](https://it.aliexpress.com/item/1005003172805226.html?spm=a2g0o.order_list.order_list_main.10.59ad3696h5Jig6&gatewayAdapt=glo2ita)
 
