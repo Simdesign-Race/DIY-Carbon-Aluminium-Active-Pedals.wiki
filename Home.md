@@ -33,6 +33,7 @@ For All details on electrical connections, PCB order or PCBA you need, Power Sup
 ### Here you find some [Reference Assembling Images](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/wiki/Reference-Assembling-Images) to have an idea on how to assembling all components
 
 ## NEWS
-16 December 2024 The SK8 support suggested in all the BOMs found online for this project has 5.5 holes for M5 screws with a 32mm center distance. However, as you know, the carriages of our linear guides have M4 screws and a 30mm center distance. Although SK8 supports can be adapted, this is not a job I like and does not give certainty of positioning. We are therefore also making this detail in aluminium, with the correct holes and center distances for our project. It will then be offered to everyone as an option, or even as a single purchasable component.
+### 16 December 2024 
+The SK8 support suggested in all the BOMs found online for this project has 5.5 holes for M5 screws with a 32mm center distance. However, as you know, the carriages of our linear guides have M4 screws and a 30mm center distance. Although SK8 supports can be adapted, this is not a job I like and does not give certainty of positioning. We are therefore also making this detail in aluminium, with the correct holes and center distances for our project. It will then be offered to everyone as an option, or even as a single purchasable component.
 ![our SK8](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/sk8%20my.png)
 
