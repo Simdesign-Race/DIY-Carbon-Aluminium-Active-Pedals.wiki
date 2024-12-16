@@ -8,11 +8,11 @@ The carbon pedal comes already assembled with its ball bearings fitted in place 
 
 N.4 SK8 Support (we are producing our Sk8 with right dimensions. see the wiki home for update)
 
+N.4 [Ball Bearings](https://amzn.eu/d/7K1ojJU) D22xd8xH7 Mod.608-2RS ABEC 9
+
 N.4 M5x30mm countersunk head screws to mount two SK8 support to the pedal
 
 N.4 M5 Lock Nut to mount two SK8 support to the pedal
-
-N.4 [Ball Bearings](https://amzn.eu/d/7K1ojJU) D22xd8xH7 Mod.608-2RS ABEC 9
  
 N.4 M4x20mm screws to mount the two SK8 to the Linear Guide (it depends on your setup and on your Linear guide)
 
@@ -22,9 +22,9 @@ N.4 M3x8mm srews to close the Electronic box for ESP32-S3
 
 N.2 M5x10mm screws to fit the electronic box (choose your version) to the aluminium base
 
-N.2 M4x8mm countersunk head screws to fit the power board to the plastic box
+N.6 M4x8mm countersunk head screws to fit the power board and the control board to the plastic box
 
-N.12 M4x12mm countersunk head screws to fit the linear guide from aliexpress (insert screws from bottom side) and to fit the control board to the plastic box
+N.8 M4x12mm countersunk head screws to fit the linear guide from aliexpress to the base (insert screws from bottom side)
 
 Or
 
