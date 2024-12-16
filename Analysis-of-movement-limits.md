@@ -21,7 +21,7 @@ The actual limit are good even for using the pedal like a throttle.
 
 ![Neutral](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/neutral.png)
 
-### From Neutral Point to Max You have a stroke of more than 20°
+### From Neutral Point to Max You have a stroke of more than 25°
 when normally a motorsport throttle is about 12° or 13°
 
 ![Travel](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/travel.png)
