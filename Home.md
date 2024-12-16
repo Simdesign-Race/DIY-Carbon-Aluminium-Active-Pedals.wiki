@@ -32,25 +32,6 @@ For All details on electrical connections, PCB order or PCBA you need, Power Sup
 
 ### Here you find some [Reference Assembling Images](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/wiki/Reference-Assembling-Images) to have an idea on how to assembling all components
 
-## Analysis of movement limits
-
-Here you are the minimun and maximun limit within which you can adjust the starting point (zero point) of the pedal plus its maximum travel.
-
-These limits can be greatly increased (almost doubled) simply by removing or modifying the 3D Printed component, called Spacer/Stopper.
-Normally, if you use this pedal for a brake pedal, you will need a stroke 5 times shorter than this one in the picture. 
-The actual limit are good even for using the pedal like a throttle.
-
-(These images and these limits are based on setup with 130W motor (the smaller) and an Aliexpress Linear guide 100mm stroke)
-
-
-### Zero Point
-
-![Min](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/max.png)
-
-### Maximum Point
-
-![Max](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/zero.png)
-
 ## NEWS
 ### 16 December 2024 
 The SK8 support suggested in all the BOMs found online for this project has 5.5 holes for M5 screws with a 32mm center distance. However, as you know, the carriages of our linear guides have M4 screws and a 30mm center distance. Although SK8 supports can be adapted, this is not a job I like and does not give certainty of positioning. We are therefore also making this detail in aluminium, with the correct holes and center distances for our project. It will then be offered to everyone as an option, or even as a single purchasable component.
