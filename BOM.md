@@ -12,7 +12,7 @@ N.4 M5x30mm countersunk head screws to mount two SK8 support to the pedal
 
 N.4 M5 Lock Nut to mount two SK8 support to the pedal
 
-N.4 Ball Bearing D22xd8xH7 - mod.608-2RS ABEC 9
+N.4 [Ball Bearings](https://amzn.eu/d/7K1ojJU) D22xd8xH7 Mod.608-2RS ABEC 9
  
 N.4 M4x20mm screws to mount the two SK8 to the Linear Guide (it depends on your setup and on your Linear guide)
 
@@ -34,7 +34,6 @@ N.4 M5 lock nut for the M5x20mm screws
 
 N.1 [Conector Male/Female 2Pin for 36V power to motor](https://it.aliexpress.com/item/1005003172805226.html?spm=a2g0o.order_list.order_list_main.10.59ad3696h5Jig6&gatewayAdapt=glo2ita)
 
-N.4 [Ball Bearings](https://amzn.eu/d/7K1ojJU) D22xd8xH7
 
 ### Linear guide
 
