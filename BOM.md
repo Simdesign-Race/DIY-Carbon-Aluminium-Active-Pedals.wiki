@@ -35,7 +35,7 @@ N.4 M5 lock nut for the M5x20mm above screws to fit the JKK60
 ___________________________________________
 
 N.1 [Conector Male/Female 2Pin for 36V power to motor](https://it.aliexpress.com/item/1005003172805226.html?spm=a2g0o.order_list.order_list_main.10.59ad3696h5Jig6&gatewayAdapt=glo2ita)
-
+___________________________________________
 
 ### Linear guide
 
@@ -44,6 +44,7 @@ N.1 [Conector Male/Female 2Pin for 36V power to motor](https://it.aliexpress.com
 or
 
 [Linear guide from JKK mod. JKK60-5-P-150-A1-F4](https://jlcmc.com/product/s/B16/BQD-JKK60/steel-linear-actuators--kk60-series?k=JKK60-5-P-150-A1-F4&productModelNumber=JKK60-5-P-150-A1-F4)
+___________________________________________
 
 ### Motor
 
@@ -52,6 +53,7 @@ or
 or
 
 [180W Motor from Stepperonline](https://www.omc-stepperonline.com/fr/servomoteur-integre-easy-nema-23-180w-3000rpm-0-6nm-84-98oz-in-20-50vdc-servomoteur-arbre-court-isv57t-180s)
+___________________________________________
 
 ### 3d Printed parts
 
