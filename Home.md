@@ -39,12 +39,11 @@ These limits can be increased simply by removing or modifying the 3D Printed com
 
 ### Zero Point
 
-![Min](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/zero.png)
+![Min](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/max.png)
 
 ### Maximum Point
 
-![Max](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/max.png)
-
+![Max](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/zero.png)
 
 ## NEWS
 ### 16 December 2024 
