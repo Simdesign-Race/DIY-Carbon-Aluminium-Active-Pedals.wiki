@@ -1,0 +1,11 @@
+# How to fit and connect the electronic PCBs in the Box
+
+## Cables preparation
+please Prepare 4 types of cable
+a) 4 conductors cable about 44cm lenght
+b) 3 conductors cable about 44cm lenght
+c) 2 conductors (red & black) cable about 44cm lenght
+d) 2 conductors (red & black) cable about 8cm lenght
+
+### a) 4 conductors cable about 44cm lenght
+!(https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/4%20cable.jpg)
