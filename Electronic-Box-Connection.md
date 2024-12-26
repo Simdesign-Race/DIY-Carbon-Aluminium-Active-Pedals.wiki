@@ -33,5 +33,14 @@ _______________________________________________
 _______________________________________________
 
 ### Cables Management
+
 Please place your cables under the base and secure them with plastic ties
+
 ![Cables management](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/cables%20management.jpg)
+_______________________________________________
+
+### Servo connection
+
+Please connect the servo as shown
+
+![Servo con](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/Servo%20connect.jpg)
