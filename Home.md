@@ -37,3 +37,5 @@ For All details on electrical connections, PCB order or PCBA you need, Power Sup
 The SK8 support suggested in all the BOMs found online for this project has 5.5 holes for M5 screws with a 32mm center distance. However, as you know, the carriages of our linear guides have M4 screws or M5 screw with a 30mm center distance. Although SK8 supports can be adapted, this is not a job I like and does not give certainty of positioning. We are therefore also making this Adapter in aluminium, with the correct holes and center distances for our project. It will then be offered to everyone as an option, or even as a single purchasable component.
 ![SK8 Adapter](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/Alu%20Adapter.png)
 
+### Please refer to the Linear Guide Mount section to find out how to use it
+
