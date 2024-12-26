@@ -4,6 +4,8 @@ with our Aluminium adapter you can use standard SK8 and perfectly fit it on an A
 
 Please pay attention to the assembly direction which is opposite for the two types of linear guides.
 
+### JKK LINEAR GUIDE MOUNT
 ![JKK Rail](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/JKK%20rail%20mount.png)
 
+### ALI LINEAR GUIDE MOUNT
 ![ALi Rail](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/ali%20rail%20mount.png)
