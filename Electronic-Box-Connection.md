@@ -1,10 +1,14 @@
 # How to fit and connect the electronic PCBs in the Box
 
 ## Cables preparation
-please Prepare 4 types of cable
+please Prepare 4 types of cables
+
 a) 4 conductors cable about 44cm lenght
+
 b) 3 conductors cable about 44cm lenght
+
 c) 2 conductors (red & black) cable about 44cm lenght
+
 d) 2 conductors (red & black) cable about 8cm lenght
 
 ### a) 4 conductors cable about 44cm lenght
