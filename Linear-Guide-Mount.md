@@ -1,4 +1,4 @@
-## Linear Guide Mount
+## Please use this images to assemble SK8 supports and other components of your DIY Active Pedals
 
 with our Aluminium adapter you can use standard SK8 and perfectly fit it on an ALI Linear Guide or JKK Linear Guide
 
