@@ -22,3 +22,4 @@ d) 2 conductors (red & black) cable about 8cm lenght
 
 ### Connect all cables as shwown in this image and then fit the PCBs in the BOX using 6pcs of M4x6mm countersunk head screws
 ![Board connect](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/board%20connect2.jpg)
+![BoxCap](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/box%20cap.jpg)
