@@ -29,7 +29,7 @@ _______________________________________________
 _______________________________________________
 
 ### Close the Box with 4pcs of M3x8mm screws
-![BoxCap](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/box%20cap.jpg
+![BoxCap](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/box%20cap.jpg)
 _______________________________________________
 
 ### Cables Management
