@@ -8,4 +8,4 @@ c) 2 conductors (red & black) cable about 44cm lenght
 d) 2 conductors (red & black) cable about 8cm lenght
 
 ### a) 4 conductors cable about 44cm lenght
-! (https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/4%20cable.jpg)
+![4 conductors cable about 44cm lenght](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/4%20cable.jpg)
