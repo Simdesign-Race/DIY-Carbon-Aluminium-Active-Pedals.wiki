@@ -57,12 +57,28 @@ ___________________________________________
 
 ### 3d Printed parts
 
-[Elettronic box for Gilphilbert control and power board](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Box%20GilPhilbert.step)
+[Elettronic box for Gilphilbert control V4 and power board](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/box%20gilphilbert%20v2.step)
 
-[Electronic box for V3 and V4 pcb based on Esp32 and Esp32-S3](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Box%20V3-V4%20ESP32-S3%20%2B%20Boot%20Button.step)
+[Box Top for Gilphilbert control V4 and power board](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/top%20gilphilbert%20v2.step)
 
-[Linear Guide Cover (optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/top%20cover.step)
+[Electronic box for V4 PCB based on Esp32-S3 and Power PCB](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Box%20Control%20V4%2BPower.step)
 
-[Dust Cover (optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Dust%20Cover.step)
+[Box Top for V4 PCB based on Esp32-S3 and Power PCB](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Top%20Box%20Control%20V4%2BPower.step)
 
-[Spacer/Stroke Stopper (optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Spacer-Stroke%20Stopper.step)
+[Boot External Button](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/boot%20external%20button.step)
+
+[Foot Rest](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Foot%20Rest.step)
+
+[Foot Stopper Soft](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Foot%20Stopper%20soft.step)
+
+[Foot Stopper High](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Foot%20stopper%20high.step)
+
+[Foot Stopper Low](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Foot%20stopper%20low.step)
+
+
+
+[Aliexpress Linear Guide Cover (optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Aliexpress%20Rail%20Cover.step)
+
+[Dust Cover (optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/dust%20cover%20x%20sk8%20adptr.step)
+
+[Spacer/Stroke Stopper (optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/spacer-stopper%20x%20sk8%20adptr.step)
