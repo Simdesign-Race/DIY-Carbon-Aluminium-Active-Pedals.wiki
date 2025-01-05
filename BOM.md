@@ -75,10 +75,12 @@ ___________________________________________
 
 [Foot Stopper Low](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Foot%20stopper%20low.step)
 
-
-
 [Aliexpress Linear Guide Cover (optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Aliexpress%20Rail%20Cover.step)
 
 [Dust Cover (optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/dust%20cover%20x%20sk8%20adptr.step)
 
-[Spacer/Stroke Stopper (optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/spacer-stopper%20x%20sk8%20adptr.step)
+[Spacer/Stroke Stopper for Ali Rail (optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/spacer-stopper%20x%20sk8%20adptr.step)
+
+[JKK Linear Guide Cover (Optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/JKK%20Rail%20Cover.step)
+
+[JKK Dust Cover (Optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/JKK%20Dust%20Cover.step)
