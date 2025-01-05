@@ -6,7 +6,7 @@ The carbon pedal comes already assembled with its ball bearings fitted in place 
 
 ### Screws and others accessories:
 
-N.4 SK8 Support (we are producing our Sk8 with right dimensions. see the wiki home for update)
+N.4 SK8 Support (our Sk8 adapter with right dimensions is available)
 
 N.4 [Ball Bearings](https://amzn.eu/d/7K1ojJU) D22xd8xH7 Mod.608-2RS ABEC 9
 
