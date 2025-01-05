@@ -20,7 +20,7 @@ N.4 M5x14mm screws to mount the two SK8 to the SK8 Adapter
 
 N.2 M8x16mm screws to mount the load cell to the two aluminium arms
 
-N.4 M3x8mm srews to close the Electronic box for ESP32-S3
+N.4 M3x8mm srews to close the Electronic box with its Top
 
 N.2 M5x10mm screws to fit the electronic box (choose your version) to the aluminium base
 
