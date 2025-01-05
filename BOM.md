@@ -58,15 +58,43 @@ ___________________________________________
 ### 3d Printed parts
 ### Please print parts according to your configuration (Gilphilbert PCBA or V4 PCB and Aliexpress or JKK linear Guide)
 
+### Gilphilbert Step files:
+
 [Elettronic box for Gilphilbert control V4 and power board](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/box%20gilphilbert%20v2.step)
 
 [Box Top for Gilphilbert control V4 and power board](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/top%20gilphilbert%20v2.step)
+
+___________________________________________
+
+### V4 PCB Step files:
 
 [Electronic box for V4 PCB based on Esp32-S3 and Power PCB](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Box%20Control%20V4%2BPower.step)
 
 [Box Top for V4 PCB based on Esp32-S3 and Power PCB](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Top%20Box%20Control%20V4%2BPower.step)
 
 [Boot External Button](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/boot%20external%20button.step)
+
+___________________________________________
+
+### Aliexpress Linear guide Step files:
+
+[Aliexpress Linear Guide Cover (optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Aliexpress%20Rail%20Cover.step)
+
+[Dust Cover (optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/dust%20cover%20x%20sk8%20adptr.step)
+
+[Spacer/Stroke Stopper for Ali Rail (optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/spacer-stopper%20x%20sk8%20adptr.step)
+
+___________________________________________
+
+### JKK Linear Guide Step files:
+
+[JKK Linear Guide Cover (Optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/JKK%20Rail%20Cover.step)
+
+[JKK Dust Cover (Optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/JKK%20Dust%20Cover.step)
+
+___________________________________________
+
+### Common Step Files:
 
 [Foot Rest](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Foot%20Rest.step)
 
@@ -75,13 +103,3 @@ ___________________________________________
 [Foot Stopper High](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Foot%20stopper%20high.step)
 
 [Foot Stopper Low](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Foot%20stopper%20low.step)
-
-[Aliexpress Linear Guide Cover (optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Aliexpress%20Rail%20Cover.step)
-
-[Dust Cover (optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/dust%20cover%20x%20sk8%20adptr.step)
-
-[Spacer/Stroke Stopper for Ali Rail (optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/spacer-stopper%20x%20sk8%20adptr.step)
-
-[JKK Linear Guide Cover (Optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/JKK%20Rail%20Cover.step)
-
-[JKK Dust Cover (Optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/JKK%20Dust%20Cover.step)
