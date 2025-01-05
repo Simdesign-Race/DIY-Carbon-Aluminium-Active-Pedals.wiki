@@ -56,6 +56,7 @@ or
 ___________________________________________
 
 ### 3d Printed parts
+### Please print parts according to your configuration (Gilphilbert PCBA or V4 PCB and Aliexpress or JKK linear Guide)
 
 [Elettronic box for Gilphilbert control V4 and power board](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/box%20gilphilbert%20v2.step)
 
