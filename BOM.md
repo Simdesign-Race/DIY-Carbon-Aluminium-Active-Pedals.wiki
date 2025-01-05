@@ -14,7 +14,7 @@ N.4 M5x30mm countersunk head screws to mount two SK8 support to the pedal
 
 N.4 M5 Lock Nut to mount two SK8 support to the pedal
 
-N.4 M4x8 low profile screws to mount the SK8 aluminium adapter to the Aliexpress Carriage on the linear guide (M5x8mm for JKK) 
+N.4 M4x10 button head screws to mount the SK8 aluminium adapter to the Aliexpress Carriage on the linear guide (M5x10mm for JKK) 
 
 N.4 M5x14mm screws to mount the two SK8 to the SK8 Adapter
 
@@ -27,6 +27,8 @@ N.2 M5x10mm screws to fit the electronic box (choose your version) to the alumin
 N.6 M4x8mm countersunk head screws to fit the power board and the control board to the plastic box
 
 N.8 M4x12mm countersunk head screws to fit the linear guide from aliexpress to the base (insert screws from bottom side)
+
+N.4 M4x12mm screws to fit the Rail Cover to the Aliexpress Linear Guide (M2,5x8mm for JKK)
 
 ___________________________________________
 or
