@@ -13,8 +13,10 @@ N.4 [Ball Bearings](https://amzn.eu/d/7K1ojJU) D22xd8xH7 Mod.608-2RS ABEC 9
 N.4 M5x30mm countersunk head screws to mount two SK8 support to the pedal
 
 N.4 M5 Lock Nut to mount two SK8 support to the pedal
- 
-N.4 M4x20mm screws to mount the two SK8 to the Linear Guide (it depends on your setup and on your Linear guide)
+
+N.4 M4x8 low profile screws to mount the SK8 aluminium adapter to the Aliexpress Carriage on the linear guide (M5x8mm for JKK) 
+
+N.4 M5x14mm screws to mount the two SK8 to the SK8 Adapter
 
 N.2 M8x16mm screws to mount the load cell to the two aluminium arms
 
