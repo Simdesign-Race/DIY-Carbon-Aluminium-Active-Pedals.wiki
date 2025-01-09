@@ -8,7 +8,7 @@ The alu set is based on the amazing DIY project of [tjfenwick](https://github.co
 ### [8 Jan 2025] New production batch and a new purchasing group Started!!! 
 The new order will, once again, have to be a minimum of 10 complete sets. If you are interested in partecipate to the Purchasing group, please join the dedicated Discord channel here [Discord server](https://discord.gg/zTfQaxpAUz) and look for this project in the Offerings (Marketplace). 
 
-### Direct link [Discord Discussion](https://discord.com/channels/1113129142142120159/1326376712455323658)
+### Direct link [Discord Discussion](https://discord.com/channels/1113129142142120159/1326376712455323658/1326376712455323658)
 
 As soon as we reach 10 interested users, you will pay for your set, and the order to the supplier will send. It takes about 18/20 days to produce and shipping.
 
