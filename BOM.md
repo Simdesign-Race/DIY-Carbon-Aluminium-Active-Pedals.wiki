@@ -33,7 +33,7 @@ N.4 M4x12mm screws to fit the Rail Cover to the Aliexpress Linear Guide (M2,5x8m
 ___________________________________________
 or
 
-N.4 M5x20mm screws to fit the JKK60 linear guide (insert screws from top side) 
+N.4 M5x30mm screws to fit the JKK60 linear guide (insert screws from top side) 
 
 N.4 M5 lock nut for the M5x20mm above screws to fit the JKK60
 ___________________________________________
