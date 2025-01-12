@@ -31,7 +31,7 @@ N.8 M4x12mm countersunk head screws to fit the linear guide from aliexpress to t
 N.4 M4x12mm screws to fit the Rail Cover to the Aliexpress Linear Guide (M2,5x8mm for JKK)
 
 ___________________________________________
-or
+### or for JKK
 
 N.4 M5x30mm screws to fit the JKK60 linear guide (insert screws from top side) 
 
