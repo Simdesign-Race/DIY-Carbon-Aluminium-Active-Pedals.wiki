@@ -35,7 +35,7 @@ ___________________________________________
 
 4x M5x30mm screws to fit the JKK60 linear guide (insert screws from top side) 
 
-4x M5 lock nut for the M5x30mm above screws to fit the JKK60
+4x M5 lock nut and M5 washer for the M5x30mm above screws to fit the JKK60
 ___________________________________________
 
 1x [Conector Male/Female 2Pin for 36V power to motor](https://it.aliexpress.com/item/1005003172805226.html?spm=a2g0o.order_list.order_list_main.10.59ad3696h5Jig6&gatewayAdapt=glo2ita)
