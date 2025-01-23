@@ -6,39 +6,39 @@ The carbon pedal comes already assembled with its ball bearings fitted in place 
 
 ### Screws and others accessories:
 
-N.4 SK8 Support (our Sk8 adapter with right dimensions is available)
+4x SK8 Support (our Sk8 adapter with right dimensions is available)
 
-N.4 [Ball Bearings](https://amzn.eu/d/7K1ojJU) D22xd8xH7 Mod.608-2RS ABEC 9
+4x [Ball Bearings](https://amzn.eu/d/7K1ojJU) D22xd8xH7 Mod.608-2RS ABEC 9
 
-N.4 M5x30mm countersunk head screws to mount two SK8 support to the pedal
+4x M5x30mm countersunk head screws to mount two SK8 support to the pedal
 
-N.4 M5 Lock Nut to mount two SK8 support to the pedal
+4x M5 Lock Nut to mount two SK8 support to the pedal
 
-N.4 M4x10 button head screws to mount the SK8 aluminium adapter to the Aliexpress Carriage on the linear guide (M5x10mm for JKK) 
+4x M4x10 button head screws to mount the SK8 aluminium adapter to the Aliexpress Carriage on the linear guide (M5x10mm for JKK) 
 
-N.4 M5x14mm screws to mount the two SK8 to the SK8 Adapter
+4x M5x14mm screws to mount the two SK8 to the SK8 Adapter
 
-N.2 M8x16mm screws to mount the load cell to the two aluminium arms
+2x M8x16mm screws to mount the load cell to the two aluminium arms
 
-N.4 M3x8mm srews to close the Electronic box with its Top
+4x M3x8mm srews to close the Electronic box with its Top
 
-N.2 M5x10mm screws to fit the electronic box (choose your version) to the aluminium base
+2x M5x10mm screws to fit the electronic box (choose your version) to the aluminium base
 
-N.6 M4x8mm countersunk head screws to fit the power board and the control board to the plastic box
+6x M4x8mm countersunk head screws to fit the power board and the control board to the plastic box
 
-N.8 M4x12mm countersunk head screws to fit the linear guide from aliexpress to the base (insert screws from bottom side)
+8x M4x12mm countersunk head screws to fit the linear guide from aliexpress to the base (insert screws from bottom side)
 
-N.4 M4x12mm screws to fit the Rail Cover to the Aliexpress Linear Guide (M2,5x8mm for JKK)
+4x M4x12mm screws to fit the Rail Cover to the Aliexpress Linear Guide (M2,5x8mm for JKK)
 
 ___________________________________________
 ### or for JKK
 
-N.4 M5x30mm screws to fit the JKK60 linear guide (insert screws from top side) 
+4x M5x30mm screws to fit the JKK60 linear guide (insert screws from top side) 
 
-N.4 M5 lock nut for the M5x30mm above screws to fit the JKK60
+4x M5 lock nut for the M5x30mm above screws to fit the JKK60
 ___________________________________________
 
-N.1 [Conector Male/Female 2Pin for 36V power to motor](https://it.aliexpress.com/item/1005003172805226.html?spm=a2g0o.order_list.order_list_main.10.59ad3696h5Jig6&gatewayAdapt=glo2ita)
+1x [Conector Male/Female 2Pin for 36V power to motor](https://it.aliexpress.com/item/1005003172805226.html?spm=a2g0o.order_list.order_list_main.10.59ad3696h5Jig6&gatewayAdapt=glo2ita)
 ___________________________________________
 
 ### Linear guide
