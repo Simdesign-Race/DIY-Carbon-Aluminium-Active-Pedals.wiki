@@ -62,11 +62,14 @@ ___________________________________________
 ### 3d Printed parts
 ### Please print parts according to your configuration (Gilphilbert PCBA or V4 PCB and Aliexpress or JKK linear Guide)
 
-### Gilphilbert Step files:
+### Gilphilbert V2.x Step files:
 
-[Elettronic box for Gilphilbert control V4 and power board](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/box%20gilphilbert%20v2.step)
+[Elettronic box for Gilphilbert V2.x PCBA](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/BOX%20V2.x%20Gilphilbert.step)
 
-[Box Top for Gilphilbert control V4 and power board](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/top%20gilphilbert%20v2.step)
+[Box Top for Gilphilbert V2.x PCBA](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Top%20V2.x%20Gilphilbert.step)
+
+[Boot Button](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/BOOT%20BTN.step)
+
 
 ___________________________________________
 
