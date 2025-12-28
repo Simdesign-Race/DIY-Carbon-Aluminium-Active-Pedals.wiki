@@ -59,7 +59,7 @@ The same component will also be mounted on the pedal side, and will even allow t
 
 ### Here some new render of the new version and details
 
-### The kit
+### The kit (Motor, Load Cell and electronic NOT included)
 ![The Kit](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/Full%20Active%20pedal.png)
 
 ### The new component called Connector
