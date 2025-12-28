@@ -46,13 +46,12 @@ _______________________________________
 
 ## NEWS 28 December 2025
 After more than a year from the birth of this Aluminum and Carbon kit and given the enormous success it had with many members of the community, we thought we would further improve the product and create a version V2.
+
 The new version has a completely redesigned pedal that allows much more travel than the previous one and, above all, does not require the use of SK8s. 
-
-Even the aluminum SK8 adapter that we had produced and which was necessary, will no longer be necessary. 
-There will be a new component called "Connector", that will allow you to attach directly to the JKK linear guide without using SK8. 
-The same component will also be mounted on the pedal side, and will even allow two adjustments for the load cell arm (up = more effort. And down = less effort and more precision)
-
 The new base is almost 4cm shorter than the previous one and also lighter, while ensuring the possibility of mounting both the 130W motor (recommended) and the longer 180W one
+Even the aluminum SK8 adapter (that we had produced and which was necessary), will no longer be necessary. 
+There will be a new component called "Connector", that will allow you to attach directly to the JKK linear guide without using SK8. 
+The same component "Connector" will also be mounted on the pedal side, and will even allow two adjustments for the load cell arm (up = more effort. And down = less effort and more precision)
 
 The new monobloc aluminium pedal and the new component will also be compatible with the previous version and can be ordered as optional accessories. (the carbon front plate for the brake or accelerator remains the same)
 
