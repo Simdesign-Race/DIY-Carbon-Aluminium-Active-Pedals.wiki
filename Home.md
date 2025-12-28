@@ -2,15 +2,16 @@
 
 ## This is my carbon fiber and aluminium set, for a DIY Active Pedals.
 
-The alu set is based on the amazing DIY project of [tjfenwick](https://github.com/tjfenwick/DIY-Sim-Racing-Active-Pedal), and [ChrGri](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal). I discovered it some weeks ago, and I was exiting in doing it in a full Carbon Fiber and Aluminium version. I have re-designed all parts and ask to one of my trusted supplier about the opportunity to produce all this parts in Aluminium. Since the minimun production pieces was of 10 complete set, I had the idea to create a purchasing group to reach this quantity. The idea was very successful and we reached 16 interested users and already launched the first production batch.
+The alu set is based on the amazing DIY project of [tjfenwick](https://github.com/tjfenwick/DIY-Sim-Racing-Active-Pedal), and [ChrGri](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal). I discovered it some weeks ago, and I was exiting in doing it in a full Carbon Fiber and Aluminium version. I have re-designed all parts and ask to one of my trusted supplier about the opportunity to produce all this parts in Aluminium. Since the minimun production pieces was of 10 complete set, I had the idea to create a purchasing group to reach this quantity. The idea was very successful and we reached a lot of interested users and already launched different production batchs.
 
 # NEW Purchasing Group
-### [8 Jan 2025] New production batch and a new purchasing group Started!!! 
-The new order will, once again, have to be a minimum of 10 complete sets. If you are interested in partecipate to the Purchasing group, please join the dedicated Discord channel here [Discord server](https://discord.gg/zTfQaxpAUz) and look for this project in the Offerings (Marketplace). 
+### Every time we reach 10 people who want the kit, we can launch a new order to the supplier
+When someone is interested, they can contact me and they will be placed on a waiting list. as soon as you reach 10, the order starts (after everyone has paid)
+It takes about 20/22 days to produce and shipping to me. And 2 more days to assemble all the batch and ship to you.
+If you are interested in partecipate to the Purchasing group, please join the dedicated Discord channel here [Discord server](https://discord.gg/zTfQaxpAUz) and look for this project in the Offerings (Marketplace). 
 
-### Direct link [Discord Discussion](https://discord.com/channels/1113129142142120159/1326376712455323658/1326376712455323658)
-
-As soon as we reach 10 interested users, you will pay for your set, and the order to the supplier will send. It takes about 18/20 days to produce and shipping.
+### Direct link [Discord Discussion]
+(https://discord.com/channels/1113129142142120159/1326376712455323658/1326376712455323658)
 
 The Carbon and Aluminium Set comes already assembled and Ready to use with a Totally assembled Carbon fiber Pedal
 
