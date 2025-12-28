@@ -54,6 +54,8 @@ The same component will also be mounted on the pedal side, and will even allow t
 
 The new base is almost 4cm shorter than the previous one and also lighter, while ensuring the possibility of mounting both the 130W motor (recommended) and the longer 180W one
 
+The new monobloc aluminium pedal and the new component will also be compatible with the previous version and can be ordered as optional accessories. (the carbon front plate for the brake or accelerator remains the same)
+
 ### Here some new render of the new version and details
 
 ### The kit (Motor, Load Cell, linear guide and electronic NOT included)
