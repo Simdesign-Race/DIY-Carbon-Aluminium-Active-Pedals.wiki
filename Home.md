@@ -6,7 +6,8 @@ The alu set is based on the amazing DIY project of [tjfenwick](https://github.co
 
 # NEW Purchasing Group
 ### Every time we reach 10 people who want the kit, we can launch a new order to the supplier
-When someone is interested, they can contact me and they will be placed on a waiting list. as soon as you reach 10, the order starts (after everyone has paid)
+When someone is interested, they can contact me and they will be placed on a waiting list. 
+As soon as we reach 10, the order starts (after everyone has paid)
 It takes about 20/22 days to produce and shipping to me. And 2 more days to assemble all the batch and ship to you.
 If you are interested in partecipate to the Purchasing group, please join the dedicated Discord channel here [Discord server](https://discord.gg/zTfQaxpAUz) and look for this project in the Offerings (Marketplace). 
 
