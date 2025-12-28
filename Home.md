@@ -56,6 +56,8 @@ The new base is almost 4cm shorter than the previous one and also lighter, while
 
 The new monobloc aluminium pedal and the new component will also be compatible with the previous version and can be ordered as optional accessories. (the carbon front plate for the brake or accelerator remains the same)
 
+Unfortunately this new kit will be a little more expensive than the previous one, but it offers many advantages and has certainly gained in beauty. now generic industrial components are no longer used, but every detail is studied and designed specifically for this kit
+
 ### Here some new render of the new version and details
 
 ### The kit (Motor, Load Cell, linear guide and electronic NOT included)
