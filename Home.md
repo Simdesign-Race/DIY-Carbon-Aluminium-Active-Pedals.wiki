@@ -62,11 +62,13 @@ The new monobloc aluminium pedal and the new component will also be compatible w
 ![The Kit](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/Full%20Active%20pedal.png)
 
 ![The Kit](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/closed.png)
+_______________________________________
 
 ### The new component called Connector
 ![Connector](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/Connector.png)
+_______________________________________
 
-### Where it is mounted
+### Where and how it is mounted
 ![Connector](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/open%20detail%20side%201.png)
 
 ![Connector](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/open%20detail%20side%202.png)
