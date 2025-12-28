@@ -43,8 +43,8 @@ The SK8 support suggested in all the BOMs found online for this project has 5.5 
 
 ![SK8 Adapter](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/Alu%20Adapter.png)
 _______________________________________
-## NEWS
-### 28 December 2025
+
+## NEWS 28 December 2025
 After more than a year from the birth of this Aluminum and Carbon kit and given the enormous success it had with many members of the community, we thought we would further improve the product and create a version V2.
 The new version has a completely redesigned pedal that allows much more travel than the previous one and, above all, does not require the use of SK8s. 
 
