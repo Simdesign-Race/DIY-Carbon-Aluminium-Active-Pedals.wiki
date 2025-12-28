@@ -59,13 +59,13 @@ The same component will also be mounted on the pedal side, and will even allow t
 
 ### Here some new render of the new version and details
 
-###The kit
+### The kit
 ![The Kit](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/Full%20Active%20pedal.png)
 
-###The new component called Connector
+### The new component called Connector
 ![Connector](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/Connector.png)
 
-###Where it is mounted
+### Where it is mounted
 ![Connector](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/open%20detail%20side%201.png)
 ![Connector](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/pedal%20detail.png)
 
