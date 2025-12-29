@@ -70,7 +70,7 @@ Now, generic industrial components are no longer used, but every detail is studi
 
 ![The Kit](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/full%20side.png)
 
-![The Kit]()
+![The Kit](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/under.PNG)
 
 _______________________________________
 
