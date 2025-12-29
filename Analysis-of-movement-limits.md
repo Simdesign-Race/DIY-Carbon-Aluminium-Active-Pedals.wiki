@@ -8,11 +8,11 @@ The actual limit are good even for using the pedal like a throttle.
 These images and these limits are based on setup with 130W motor (the smaller - reccomended) and with the 180W motor, using a JKK Linear Guide (The best solution)
 
 ## 130W motor + JKK Linear guide
-### Zero Point
+### 0%
 
 ![Min](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/130w%205.png)
 
-### Maximum Point
+### 100% Point
 
 ![Max](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/130w%2030.png)
 
