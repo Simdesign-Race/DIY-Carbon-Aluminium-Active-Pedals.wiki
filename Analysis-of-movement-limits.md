@@ -23,4 +23,17 @@ These images and these limits are based on setup with 130W motor (the smaller - 
 ### From Neutral Point to Max You have a stroke of more than 29°
 when normally a motorsport throttle is about 11° or 12°
 
-![Travel](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/travel2.png)
+## 180W motor + JKK Linear guide
+### 0% limit
+
+![Min](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/180w%205.png)
+
+### 100% limit
+
+![Max](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/180w%2030.png)
+
+### Neutral Point
+
+![Neutral](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/180w%200.png)
+
+
