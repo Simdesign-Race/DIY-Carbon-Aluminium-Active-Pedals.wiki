@@ -3,11 +3,11 @@
 ## Cables preparation
 please Prepare 4 types of cables (color maybe differents)
 
-a) 4 conductors cable about 44cm lenght
+a) 4 conductors cable about 40cm lenght
 
-b) 3 conductors cable about 44cm lenght
+b) 3 conductors cable about 40cm lenght
 
-c) 2 conductors (red & black) cable about 44cm lenght
+c) 2 conductors (red & black) cable about 40cm lenght
 
 _______________________________________________
 
