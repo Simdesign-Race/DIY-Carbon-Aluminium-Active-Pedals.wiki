@@ -1,6 +1,6 @@
 ## Analysis of movement limits V2 Version
 
-Here you are the minimun and maximun limit within which you can adjust the starting point (zero point) of the pedal plus its maximum travel.
+Here you are the minimun and maximun limit, within which you can adjust the starting point (zero point) of the pedal plus its maximum travel (you can adjust stroke, force and other settings via software)
 
 Normally, if you use this pedal for a brake pedal, you will need a stroke 10 times shorter than this one in the picture. 
 The actual limit are good even for using the pedal like a throttle.
