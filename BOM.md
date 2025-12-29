@@ -46,7 +46,7 @@ ___________________________________________
 
 [Linear guide from Aliexpress 1605 or 1610 Ballscrew 100mm stroke](https://it.aliexpress.com/item/32949212504.html?spm=a2g0o.order_list.order_list_main.29.133e3696bEdljh&gatewayAdapt=glo2ita)
 
-### or THE BEST SOLUTION strongly recommended:
+### Or THE BEST SOLUTION strongly recommended:
 
 [Linear guide from JKK mod. JKK60-5-P-150-A1-F4](https://jlcmc.com/product/s/B16/BQD-JKK60/steel-linear-actuators--kk60-series?k=JKK60-5-P-150-A1-F4&productModelNumber=JKK60-5-P-150-A1-F4)
 ___________________________________________
