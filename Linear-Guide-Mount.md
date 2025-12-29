@@ -11,5 +11,5 @@ Please pay attention to the assembly direction.
 
 __________________________________
 
-### ALI LINEAR GUIDE MOUNT
+### ALIEXPRESS LINEAR GUIDE MOUNT (OLD VERSION)
 ![ALi Rail](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/ali%20rail%20mount.png)
