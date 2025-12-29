@@ -33,7 +33,7 @@ ___________________________________________
 4x M4x12mm screws to fit the Rail Cover to the Aliexpress Linear Guide
 ___________________________________________
 
-### or for JKK Linear guide
+### or for JKK Linear guide (strongly recommended)
 
 4x M5x35mm screws to fit the JKK60 linear guide (insert screws from top side) 
 
@@ -53,7 +53,7 @@ ___________________________________________
 
 ### Motor
 
-[130W Motor from Stepperonline](https://www.omc-stepperonline.com/fr/nema-23-servomoteur-simple-integre-130w-3000rpm-0-45nm-63-73oz-in-20-50vdc-servomoteur-arbre-court-isv57t-130s) Recommended
+[130W Motor from Stepperonline](https://www.omc-stepperonline.com/fr/nema-23-servomoteur-simple-integre-130w-3000rpm-0-45nm-63-73oz-in-20-50vdc-servomoteur-arbre-court-isv57t-130s) (Recommended)
 
 or
 
