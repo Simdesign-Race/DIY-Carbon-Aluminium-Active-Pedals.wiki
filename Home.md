@@ -48,15 +48,17 @@ _______________________________________
 ## NEWS 28 December 2025
 After more than a year from the birth of this Aluminum and Carbon kit and given the enormous success it had with many members of the community, we thought we would further improve the product and create a version V2.
 
-The new version has a completely redesigned pedal that allows much more travel than the previous one and, above all, does not require the use of SK8s. 
+The new version has a completely redesigned monobloc aluminium pedal, that allows much more travel than the previous one and, above all, does not require the use of SK8s. 
 The new base is almost 4cm shorter than the previous one and also lighter, while ensuring the possibility of mounting both the 130W motor (recommended) and the longer 180W one
 Even the aluminum SK8 adapter (that we had produced and which was necessary), will no longer be necessary. 
-There will be a new component called "Connector", that will allow you to attach directly to the JKK linear guide without using SK8. 
+There will be a new component called "Connector", that will allow you to attach directly to the JKK linear guide without using SK8 and SK8 Adapter. 
+
 The same component "Connector" will also be mounted on the pedal side, and will even allow two adjustments for the load cell arm (up = more effort. And down = less effort and more precision)
 
 The new monobloc aluminium pedal and the new component will also be compatible with the previous version and can be ordered as optional accessories. (the carbon front plate for the brake or accelerator remains the same)
 
-Unfortunately this new kit will be a little more expensive than the previous one, but it offers many advantages and has certainly gained in beauty. now generic industrial components are no longer used, but every detail is studied and designed specifically for this kit
+Unfortunately this new kit will be a little more expensive than the previous one, but it offers many advantages and has certainly gained in beauty. 
+Now, generic industrial components are no longer used, but every detail is studied and designed specifically for this kit, and you will save the purchase of the 4 sk8.
 
 ### Here some new render of the new version and details
 
