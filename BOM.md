@@ -31,7 +31,7 @@ ___________________________________________
 
 ### or for JKK Linear guide
 
-4x M5x30mm screws to fit the JKK60 linear guide (insert screws from top side) 
+4x M5x35mm screws to fit the JKK60 linear guide (insert screws from top side) 
 
 4x M5 lock nut and M5 washer for the M5x30mm above screws to fit the JKK60
 
