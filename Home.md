@@ -79,9 +79,15 @@ _______________________________________
 _______________________________________
 
 ### Where and how it is mounted
+
+### On the linear guire
+
 ![Connector](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/open%20detail%20side%201.png)
 
 ![Connector](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/open%20detail%20side%202.png)
+_______________________________________
+
+### On the Pedal
 
 ![Connector](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/pedal%20detail.png)
 
