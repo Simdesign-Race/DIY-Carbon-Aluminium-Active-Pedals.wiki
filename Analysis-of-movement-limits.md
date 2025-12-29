@@ -1,4 +1,4 @@
-## Analysis of movement limits
+## Analysis of movement limits (old version)
 
 Here you are the minimun and maximun limit within which you can adjust the starting point (zero point) of the pedal plus its maximum travel.
 
