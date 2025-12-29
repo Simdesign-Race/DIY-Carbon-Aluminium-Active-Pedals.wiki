@@ -34,9 +34,14 @@ _______________________________________________
 
 ### Cables Management
 
-Please place your cables under the base and secure them with plastic ties
+Please pass the load cell cable as shown in  this image and then place all the cables under the base and secure them with plastic ties
 
-![Cables management](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/cables%20management.jpg)
+![Cables management](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/cables%20management%2001.jpeg)
+
+![Cables management 1](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/cables%20management%2002.jpeg)
+
+![Cables management 2](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/cables%20management%2003.jpeg)
+
 _______________________________________________
 
 ### Servo connection
