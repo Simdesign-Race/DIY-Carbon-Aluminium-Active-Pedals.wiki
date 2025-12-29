@@ -5,7 +5,7 @@ Here you are the minimun and maximun limit within which you can adjust the start
 Normally, if you use this pedal for a brake pedal, you will need a stroke 10 times shorter than this one in the picture. 
 The actual limit are good even for using the pedal like a throttle.
 
-(These images and these limits are based on setup with 130W motor (the smaller - reccomended) and a JKK Linear Guide (The best solution)
+These images and these limits are based on setup with 130W motor (the smaller - reccomended) and with the 180W motor, using a JKK Linear Guide (The best solution)
 
 
 ### Zero Point
