@@ -80,7 +80,7 @@ _______________________________________
 
 ### Where and how it is mounted
 
-### On the linear guire
+### On the linear guide
 
 ![Connector](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/open%20detail%20side%201.png)
 
