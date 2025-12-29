@@ -13,6 +13,8 @@ The New Monobloc Aluminium pedal comes already assembled with its ball bearings 
 
 4x M3x6mm grub screws to block the aluminium cylinders inside the new "Connector"
 
+4x M8x12x0.5 shims (or M8x14x0.5)
+ 
 2x M8x16mm screws to mount the load cell to the two aluminium arms
 
 4x M3x8mm srews to close the Electronic box with its Top
