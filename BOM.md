@@ -19,33 +19,35 @@ The New Monobloc Aluminium pedal comes already assembled with its ball bearings 
 
 4x M3x6mm countersunk head screws to fit the Electronic board to the plastic box
 
-8x M4x12mm countersunk head screws to fit the linear guide from aliexpress to the base (insert screws from bottom side)
-
-4x M4x12mm screws to fit the Rail Cover to the Aliexpress Linear Guide (M2,5x8mm for JKK)
-
 ___________________________________________
-### or for JKK
+### for Aliexpress Linear guide
+
+4x M4x12mm Flat head screws to fit the linear guide from aliexpress to the base (insert screws from bottom side)
+
+4x M4x12mm screws to fit the Rail Cover to the Aliexpress Linear Guide
+___________________________________________
+
+### or for JKK Linear guide
 
 4x M5x30mm screws to fit the JKK60 linear guide (insert screws from top side) 
 
 4x M5 lock nut and M5 washer for the M5x30mm above screws to fit the JKK60
-___________________________________________
 
-1x [Conector Male/Female 2Pin for 36V power to motor](https://it.aliexpress.com/item/1005003172805226.html?spm=a2g0o.order_list.order_list_main.10.59ad3696h5Jig6&gatewayAdapt=glo2ita)
+4x M2,5x8mm screws to fit the Rail Cover to the JKK Linear Guide
 ___________________________________________
 
 ### Linear guide
 
 [Linear guide from Aliexpress 1605 or 1610 Ballscrew 100mm stroke](https://it.aliexpress.com/item/32949212504.html?spm=a2g0o.order_list.order_list_main.29.133e3696bEdljh&gatewayAdapt=glo2ita)
 
-or
+or THE BEST SOLUTION:
 
 [Linear guide from JKK mod. JKK60-5-P-150-A1-F4](https://jlcmc.com/product/s/B16/BQD-JKK60/steel-linear-actuators--kk60-series?k=JKK60-5-P-150-A1-F4&productModelNumber=JKK60-5-P-150-A1-F4)
 ___________________________________________
 
 ### Motor
 
-[130W Motor from Stepperonline](https://www.omc-stepperonline.com/fr/nema-23-servomoteur-simple-integre-130w-3000rpm-0-45nm-63-73oz-in-20-50vdc-servomoteur-arbre-court-isv57t-130s)
+[130W Motor from Stepperonline](https://www.omc-stepperonline.com/fr/nema-23-servomoteur-simple-integre-130w-3000rpm-0-45nm-63-73oz-in-20-50vdc-servomoteur-arbre-court-isv57t-130s) Recommended
 
 or
 
