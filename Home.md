@@ -15,7 +15,7 @@ If you are interested in partecipate to the Purchasing group, please join the de
 (https://discord.com/channels/1113129142142120159/1326376712455323658/1326376712455323658)
 
 The Carbon and Aluminium Set comes already assembled and Ready to use with a Totally assembled Carbon fiber Pedal
-
+OLD VERSION
 ![The Alu Set](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/render%20total%2001.png)
 _______________________________________
 
