@@ -1,30 +1,23 @@
-# BOM
+# BOM for Version 2 (not verified anf fnished yet)
 
-The carbon pedal comes already assembled with its ball bearings fitted in place and already mounted on the aluminium base - ready to use!
+The New Monobloc Aluminium pedal comes already assembled with its ball bearings fitted in place and already mounted on the aluminium base - ready to use!
 
 ## Here is a list of what you need to finish mounting your Active Pedals:
 
 ### Screws and others accessories:
 
-4x SK8 Support (our Sk8 adapter with right dimensions is available)
-
 4x [Ball Bearings](https://amzn.eu/d/7K1ojJU) D22xd8xH7 Mod.608-2RS ABEC 9
 
-4x M5x30mm countersunk head screws to mount two SK8 support to the pedal
-
-4x M5 Lock Nut to mount two SK8 support to the pedal
-
-4x M4x10 button head screws to mount the SK8 aluminium adapter to the Aliexpress Carriage on the linear guide (M5x10mm for JKK) 
-
-4x M5x14mm screws to mount the two SK8 to the SK8 Adapter
+4x M5x12mm Cylindrical head hexagon socket screw, to mount the new "Connector" to the JKK Linear guide carriage
+*(M4x12mm for Aliexpress linear guide type) 
 
 2x M8x16mm screws to mount the load cell to the two aluminium arms
 
 4x M3x8mm srews to close the Electronic box with its Top
 
-2x M5x10mm screws to fit the electronic box (choose your version) to the aluminium base
+2x M5x8mm screws to fit the electronic box (choose your version) to the aluminium base
 
-6x M4x8mm countersunk head screws to fit the power board and the control board to the plastic box
+4x M3x6mm countersunk head screws to fit the Electronic board to the plastic box
 
 8x M4x12mm countersunk head screws to fit the linear guide from aliexpress to the base (insert screws from bottom side)
 
