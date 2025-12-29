@@ -56,7 +56,7 @@ There will be a new component called "Connector", that will allow you to attach 
 
 The same component "Connector" will also be mounted on the pedal side, and will even allow two adjustments for the load cell arm (up = more effort. And down = less effort and more precision)
 
-The new monobloc aluminium pedal and the new "Connector" will also be compatible with the previous version and can be ordered as optional accessories. [See Here for mounting instruction!](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/wiki#old-version-conversion-instruction) 
+The new monobloc aluminium pedal and the new "Connector" will also be compatible with the previous version and can be ordered as optional accessories. [look here at the bottom of this page for mounting instruction](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/wiki#old-version-conversion-instruction) 
 (the carbon front plate for the brake or accelerator remains the same)
 
 Unfortunately this new kit will be a little more expensive than the previous one, but it offers many advantages and has certainly gained in beauty. 
@@ -94,5 +94,5 @@ _______________________________________
 _______________________________________
 
 ## Old Version conversion instruction
-If you want, you can convert your version, with the new "Monobloc Aluminium Pedal" and the new "Connectors". Look at this image to understand how to mount the new pedal using screws and spacers that you already have in the current version.
+### If you want, you can convert your version, with the new "Monobloc Aluminium Pedal" and the new "Connectors". Look at this image to understand how to mount the new pedal using screws and spacers that you already have in the current version.
 ![Conversion](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/old%20version%20conv.png)
