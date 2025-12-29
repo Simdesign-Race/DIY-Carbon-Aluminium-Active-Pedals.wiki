@@ -49,7 +49,8 @@ _______________________________________
 After more than a year from the birth of this Aluminum and Carbon kit and given the enormous success it had with many members of the community, we thought we would further improve the product and create a version V2.
 
 The new version has a completely redesigned monobloc aluminium pedal, that allows much more travel than the previous one and, above all, does not require the use of SK8s. 
-The new base is almost 4cm shorter than the previous one and also lighter, while ensuring the possibility of mounting both the 130W motor (recommended) and the longer 180W one
+The new base is almost 4cm shorter than the previous one and also lighter, while ensuring the possibility of mounting both the 130W motor (recommended) and the longer 180W one. Furthermore, the new base includes a cap to close and protect the motor driver and the cables underneath
+
 Even the aluminum SK8 adapter (that we had produced and which was necessary), will no longer be necessary. 
 There will be a new component called "Connector", that will allow you to attach directly to the JKK linear guide without using SK8 and SK8 Adapter. 
 
@@ -68,6 +69,9 @@ Now, generic industrial components are no longer used, but every detail is studi
 ![The Kit](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/closed.png)
 
 ![The Kit](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Images/full%20side.png)
+
+![The Kit]()
+
 _______________________________________
 
 ### The new component called Connector
