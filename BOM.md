@@ -19,11 +19,11 @@ The New Monobloc Aluminium pedal comes already assembled with its ball bearings 
  
 2x M8x16mm screws to mount the load cell to the two aluminium arms
 
-4x M3x8mm srews to close the Electronic box with its Top
+4x M3x6mm countersunk head screws to fit the Electronic board to the plastic box
+
+4x M3x8mm countersunk head screws to close the Electronic box with its Top
 
 2x M5x8mm screws to fit the electronic box (choose your version) to the aluminium base
-
-4x M3x6mm countersunk head screws to fit the Electronic board to the plastic box
 
 ___________________________________________
 ### for Aliexpress Linear guide
