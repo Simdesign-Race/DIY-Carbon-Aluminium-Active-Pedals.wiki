@@ -19,10 +19,6 @@ _______________________________________________
 ![3 conductors cable about 44cm lenght](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/3%20cable.jpg)
 _______________________________________________
 
-### c) 2 conductors (red & black) cable about 44cm lenght + 8cm lenght
-![c) & d)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/PSU%20UP.jpg)
-_______________________________________________
-
 ### Connect all cables as shwown in this image and then fit the PCBs in the BOX using 6pcs of M4x6mm countersunk head screws
 ![Board connect](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/board%20connect2.jpg)
 _______________________________________________
