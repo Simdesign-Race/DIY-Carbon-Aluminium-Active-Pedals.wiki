@@ -1,11 +1,13 @@
-## Please use this images to assemble SK8 supports and other components of your DIY Active Pedals
+## Please use this images to assemble the new "Connector" and other components of your DIY Active Pedals
 
-with our Aluminium adapter you can use standard SK8 and perfectly fit it on an ALI Linear Guide or JKK Linear Guide
-
-Please pay attention to the assembly direction which is opposite for the two types of linear guides.
+Please pay attention to the assembly direction.
 
 ### JKK LINEAR GUIDE MOUNT
-![JKK Rail](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/JKK%20rail%20mount.png)
+![JKK Rail01](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/JKK%20mount%2001.png)
+
+![JKK Rail02](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/JKK%20mount%2002.png)
+
+![JKK Rail03](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/JKK%20mount%2003.png)
 
 __________________________________
 
