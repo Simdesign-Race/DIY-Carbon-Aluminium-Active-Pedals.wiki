@@ -1,7 +1,7 @@
 # How to fit and connect the electronic PCBs in the Box
 
 ## Cables preparation
-please Prepare 4 types of cables (color maybe differents)
+please Prepare 3 types of cables (color maybe differents)
 
 a) 4 conductors cable about 40cm lenght
 
