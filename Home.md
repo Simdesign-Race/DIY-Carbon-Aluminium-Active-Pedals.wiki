@@ -58,7 +58,7 @@ There will be a new component called "Connector", that will allow you to attach 
 
 The same component "Connector" will also be mounted on the pedal side, and will even allow two adjustments for the load cell arm (up = more effort. And down = less effort and more precision)
 
-The new monobloc aluminium pedal and the new "Connector" will also be compatible with the previous version and can be ordered as optional accessories. Look at the bottom of this page for mounting instruction. (the carbon front plate for the brake or accelerator remains the same)
+The new monobloc aluminium pedal and the new "Connector" will also be compatible with the previous version and can be ordered as optional accessories (The Conversion Kit) Look at the bottom of this page for mounting instruction. (the carbon front plate for the brake or accelerator remains the same)
 
 Unfortunately this new kit will be a little more expensive than the previous one, but it offers many advantages and has certainly gained in beauty. 
 Now, generic industrial components are no longer used, but every detail is studied and designed specifically for this kit, and you will save the purchase of the 4 sk8.
