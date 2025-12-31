@@ -11,7 +11,7 @@ The New Monobloc Aluminium pedal comes already assembled with its ball bearings 
 4x M5x12mm Cylindrical head hexagon socket screw, to mount the new "Connector" to the JKK Linear guide carriage
 *(M4x12mm for Aliexpress linear guide type) 
 
-4x M3x6mm set screws to block the aluminium cylinders inside the new "Connector"
+6x M3x6mm set screws to block the two aluminium cylinders inside the new "Connector" and inside the pedal (coul be replaced with 4x M3x6mm screws - Connector, and 2x M3x8mm screws - Pedal)
 
 4x M3x6mm screws to fit the dust cover to JKK Linear guide
 
