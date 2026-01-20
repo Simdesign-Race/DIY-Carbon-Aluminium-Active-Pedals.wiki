@@ -93,3 +93,15 @@ _______________________________________
 ## NEWS 20 January 2026 - Metal "Cover Kit" and Metal front plate with side guards
 
 ### You can now have, as option, the cover for the JKK rail and its dust cover (we call it Cover Kit)
+
+![Cover Kit](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/cover%20kit.png)
+_______________________________________
+
+### You can now have two different front plate: 1)Standard Carbon Fiber plate, or 2)Metal Front plate with side guards
+Or you can mount both too
+
+![Metal](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/side%20guards%20plate.png)
+
+![Both](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/metal%20and%20carbon%20plate.png)
+
+
