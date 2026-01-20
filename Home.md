@@ -106,3 +106,8 @@ Look at this images to understand what you get with the conversion kit and how t
 **![Conversion](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/old%20version%20conv.png)**
 __________________________________
 **![Conversion](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/Secure%20pedal.png)**
+
+
+## NEWS 20 January 2026 - Metal "Cover Kit" and Metal front plate with side guards
+
+### You can now have, as option, the cover for the JKK rail and its dust cover (we call it Cover Kit)
