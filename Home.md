@@ -88,10 +88,7 @@ _______________________________________
 _______________________________________
 
 ## Old Version conversion instruction please see [here](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/wiki/OLD-Version-Conversion-instructions#old-version-conversion-instruction)
-
 __________________________________
-**![Conversion](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/Secure%20pedal.png)**
-
 
 ## NEWS 20 January 2026 - Metal "Cover Kit" and Metal front plate with side guards
 
