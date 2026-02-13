@@ -26,12 +26,6 @@ The New Monobloc Aluminium pedal comes already assembled with its ball bearings 
 2x M5x8mm screws to fit the electronic box (choose your version) to the aluminium base
 
 ___________________________________________
-### for Aliexpress Linear guide
-
-4x M4x12mm Flat head screws to fit the linear guide from aliexpress to the base (insert screws from bottom side)
-
-4x M4x12mm screws to fit the Rail Cover to the Aliexpress Linear Guide
-___________________________________________
 
 ### for JKK Linear guide (strongly recommended)
 
