@@ -64,7 +64,7 @@ ___________________________________________
 
 ### Gilphilbert V2.x Step files:
 
-[Elettronic box for Gilphilbert V2.x PCBA](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/BOX%20V2.x%20Gilphilbert.step)
+[Elettronic box for Gilphilbert V2.x PCBA - for antenna](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/BOX%20V2.x%20Gilphilbert%20for%20antenna.step)
 
 [Box Top for Gilphilbert V2.x PCBA](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Top%20V2.x%20Gilphilbert.step)
 
