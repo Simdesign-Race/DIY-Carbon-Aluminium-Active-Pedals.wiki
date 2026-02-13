@@ -100,7 +100,7 @@ ___________________________________________
 
 [JKK Dust Cover (Optional)](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/JKK%20Dust%20Cover.step)
 
-[JKK Socket H15mm](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/JKK%20SOCKET.step)
+[JKK Socket H16mm](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/JKK%20SOCKET%20H16.step)
 
 ___________________________________________
 
