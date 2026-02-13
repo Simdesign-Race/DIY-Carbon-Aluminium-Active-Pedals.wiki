@@ -49,6 +49,9 @@ ___________________________________________
 or
 
 [180W Motor from Stepperonline](https://www.omc-stepperonline.com/fr/servomoteur-integre-easy-nema-23-180w-3000rpm-0-6nm-84-98oz-in-20-50vdc-servomoteur-arbre-court-isv57t-180s)
+
+### Coupler - select 8x8 diameter and model is D25L35
+[Coupler](https://it.aliexpress.com/item/1005006031199563.html?spm=a2g0o.order_list.order_list_main.222.4ac53696GRupdv&gatewayAdapt=glo2ita)
 ___________________________________________
 
 ### Load Cell
