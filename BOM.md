@@ -52,7 +52,7 @@ or
 ___________________________________________
 
 ### 3d Printed parts
-### Please print parts according to your configuration (Gilphilbert PCBA or V4 PCB and Aliexpress or JKK linear Guide)
+### Please print parts according to your configuration (Gilphilbert PCBA or V4 PCB)
 
 ### Gilphilbert V2.x Step files:
 
