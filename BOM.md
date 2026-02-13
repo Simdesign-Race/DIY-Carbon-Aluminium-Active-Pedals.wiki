@@ -86,7 +86,7 @@ ___________________________________________
 ___________________________________________
 
 ### Common Step Files:
-[Lower Cover for the motor driver](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Tappo%20inferiore%20V2.step)
+[Lower Cover for the motor driver](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Lower%20driver%20cover%20V2.step)
 
 [Foot Rest V2](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Foot%20Rest%20V2.step)
 
