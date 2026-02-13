@@ -86,12 +86,13 @@ ___________________________________________
 ___________________________________________
 
 ### Common Step Files:
+
 [Lower Cover for the motor driver](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Lower%20driver%20cover%20V2.step)
 
-[Foot Rest V2](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Foot%20Rest%20V2.step)
-
-[Rubber Foot Stopper Soft](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/rubber%20soft%20stopper%20v2.step)
-
-[Foot Stopper V2](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Battitacco%20PER%20PERNO%20V3.step)
-
 [Foot Stopper Low](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Foot%20stopper%20low.step)
+
+[Foot Rest V2 - included in the set](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Foot%20Rest%20V2.step)
+
+[Rubber Foot Stopper Soft - included in the set](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/rubber%20soft%20stopper%20v2.step)
+
+[Foot Stopper V2 - included in the set](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Battitacco%20PER%20PERNO%20V3.step)
