@@ -51,6 +51,11 @@ or
 [180W Motor from Stepperonline](https://www.omc-stepperonline.com/fr/servomoteur-integre-easy-nema-23-180w-3000rpm-0-6nm-84-98oz-in-20-50vdc-servomoteur-arbre-court-isv57t-180s)
 ___________________________________________
 
+### Load Cell
+[Load Cell - select 200kg at this link or similar](https://it.aliexpress.com/item/1005006457978098.html?spm=a2g0o.order_list.order_list_main.26.261e3696lBBhMJ&gatewayAdapt=glo2ita)
+
+___________________________________________
+
 ### 3d Printed parts
 ### Please print parts according to your configuration (Gilphilbert PCBA or V4 PCB)
 
