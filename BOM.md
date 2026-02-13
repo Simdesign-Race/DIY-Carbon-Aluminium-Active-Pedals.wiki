@@ -92,6 +92,6 @@ ___________________________________________
 
 [Rubber Foot Stopper Soft](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Foot%20Stopper%20soft.step)
 
-[Foot Stopper V2](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Foot%20stopper%20high.step)
+[Foot Stopper V2](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Battitacco%20PER%20PERNO%20V3.step)
 
 [Foot Stopper Low](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Foot%20stopper%20low.step)
