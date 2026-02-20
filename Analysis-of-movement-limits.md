@@ -46,6 +46,6 @@ ____________________________________
 
 ____________________________________
 
-### Kynematic
+### Kinematic
 
-![Kynematic](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/kynematic%20v2.png)
+![Kinematic](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/kynematic%20v2.png)
