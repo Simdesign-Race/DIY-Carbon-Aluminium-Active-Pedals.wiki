@@ -87,9 +87,9 @@ ___________________________________________
 
 [JKK Socket H16mm - Mandatory](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/JKK%20SOCKET%20H16.step)
 
-[JKK Linear Guide Cover V2 (Optional - you can buy the metal "Cover Kit")](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/JKK%20Rail%20Cover%20V2.step)
+[JKK Linear Guide Cover V2 (Optional - you can buy the metal "Cover Kit")](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/JKK%20Rail%20Cover%20V2%20ferro.step)
 
-[JKK Dust Cover (Optional - you can buy the metal "Cover Kit")](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/JKK%20Dust%20Cover.step)
+[JKK Dust Cover (Optional - you can buy the metal "Cover Kit")](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/JKK%20Dust%20Cover%20V2.step)
 
 ___________________________________________
 
