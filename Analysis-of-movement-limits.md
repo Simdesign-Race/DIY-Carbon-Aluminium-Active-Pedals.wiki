@@ -44,3 +44,8 @@ ____________________________________
 
 ### From Neutral Point to Max You have a stroke of more than 29°, when normally a motorsport throttle is about 11° or 12° and a brake is about 4° or 5°
 
+____________________________________
+
+### Kynematic
+
+![Kynematic](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Mount%20Images/kynematic%20v2.png)
