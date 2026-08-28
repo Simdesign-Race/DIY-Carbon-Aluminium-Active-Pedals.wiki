@@ -25,8 +25,6 @@ The New Monobloc Aluminium pedal comes already assembled with its ball bearings 
 
 2x M5x8mm screws to fit the electronic box (choose your version) to the aluminium base
 
-___________________________________________
-
 ### for JKK Linear guide (strongly recommended)
 
 4x M5x35mm screws to fit the JKK60 linear guide (insert screws from top side) 
@@ -34,13 +32,11 @@ ___________________________________________
 4x M5 lock nut and M5 washer for the M5x35mm above screws to fit the JKK60
 
 4x M2,5x8mm screws to fit the Rail Cover to the JKK Linear Guide
-___________________________________________
 
 ### Linear guide
 THE BEST SOLUTION strongly recommended:
 
 [Linear guide from JKK mod. JKK60-5-P-150-A1-F4](https://jlcmc.com/product/s/B16/BQD-JKK60/steel-linear-actuators--kk60-series?k=JKK60-5-P-150-A1-F4&productModelNumber=JKK60-5-P-150-A1-F4)
-___________________________________________
 
 ### Motor
 
@@ -52,12 +48,9 @@ or
 
 ### Coupler
 [Coupler - select 8x8 diameter and model is D25L35](https://it.aliexpress.com/item/1005006031199563.html?spm=a2g0o.order_list.order_list_main.222.4ac53696GRupdv&gatewayAdapt=glo2ita)
-___________________________________________
 
 ### Load Cell
 [Load Cell - select 200kg at this link or similar](https://it.aliexpress.com/item/1005006457978098.html?spm=a2g0o.order_list.order_list_main.26.261e3696lBBhMJ&gatewayAdapt=glo2ita)
-
-___________________________________________
 
 ### 3d Printed parts
 ### Please print parts according to your configuration (Gilphilbert PCBA or V4 PCB)
@@ -70,9 +63,6 @@ ___________________________________________
 
 [Boot Button](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/BOOT%20BTN.step)
 
-
-___________________________________________
-
 ### V4 PCB Step files:
 
 [Electronic box for V4 PCB based on Esp32-S3 and Power PCB](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/Box%20Control%20V4%2BPower.step)
@@ -81,8 +71,6 @@ ___________________________________________
 
 [Boot External Button](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/boot%20external%20button.step)
 
-___________________________________________
-
 ### JKK Linear Guide Step files:
 
 [JKK Socket H16mm - Mandatory](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/JKK%20SOCKET%20H16.step)
@@ -90,8 +78,6 @@ ___________________________________________
 [JKK Linear Guide Cover V2 (Optional - you can buy the metal "Cover Kit")](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/JKK%20Rail%20Cover%20V2%20ferro.step)
 
 [JKK Dust Cover (Optional - you can buy the metal "Cover Kit")](https://github.com/Simdesign-Race/DIY-Carbon-Aluminium-Active-Pedals/blob/main/Step%20Files/JKK%20Dust%20Cover%20V2.step)
-
-___________________________________________
 
 ### Common Step Files:
 
