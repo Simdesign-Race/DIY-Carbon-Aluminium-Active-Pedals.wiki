@@ -1,4 +1,4 @@
-# BOM for Version 2
+# BOM for Version2
 
 The New Monobloc Aluminium pedal comes already assembled with its ball bearings fitted in place and already mounted on the aluminium base - ready to use!
 
